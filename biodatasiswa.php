@@ -75,7 +75,7 @@ elseif (isset($_POST['submi'])) {
 } 
 else {
 ?>
-    <form action="listsiswa.php" method="post">
+    <form action="biodatasiswa.php" method="post">
         <h3>Jumlah siswa yang akan diinput:</h3>
         <input type="number" name="jumlah" placeholder="jumlah" required><br><br>
         <input type="submit" value="Submit" name="submitt">
@@ -86,4 +86,5 @@ else {
 ?>
 
 </body>
+
 </html>
